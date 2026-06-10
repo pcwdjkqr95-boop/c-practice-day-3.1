@@ -1,0 +1,24 @@
+#include<stdio.h>
+int main()
+{	int rm,lm,rem=0,temp,n,SUMI=0,SUMO=0;
+
+	printf ("ENTER A NUMBER");
+	scanf ("%d",&n);
+
+	rm=n%10;
+
+	for(temp=n/10; temp>9; temp=temp/10)
+	{
+		rem=temp%10;
+		SUMO= SUMO+rem;
+	}
+
+	lm=temp;
+	SUMI=lm+rm;
+	if (SUMI==SUMO)
+		printf ("\n XYLEM NUMBER");
+	else
+		printf ("NOT A XYLEM NUMBER");
+
+	return 0;
+}
